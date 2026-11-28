@@ -107,7 +107,7 @@ export default function Hero({ dictionary }: HeroProps) {
                 {t.hero.cards.nextEvent.date}
               </div>
 
-              <div className="grid grid-cols-4 gap-1 text-center">
+              <div className="hidden grid grid-cols-4 gap-1 text-center">
                 <div className="bg-white/20 rounded p-1">
                   <div className="text-xs font-bold text-white">
                     {timeLeft.days}
